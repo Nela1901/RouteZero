@@ -12,7 +12,6 @@
 | **Integrantes** | Inciso Aguilar Elizabeth Antonela, Espinoza Tiza Yago Imanol, Guerra Lozano Keen, Uscuvilca Ramos Abraham Luis |
 | **Periodo Reportado** | 17-08-2026 a 22-11-2026 (línea base de 14 semanas) y cierre final en las semanas 15 y 16 |
 | **Fecha de Corte** | 2026-11-30 |
-| **Fecha de elaboración** | 2026-11-24 |
 | **Versión** | 1.0.0 |
 
 ---
@@ -67,3 +66,4 @@ Este reporte compara lo planificado con lo real en tres dimensiones: cronograma,
 | Versión | Fecha | Cambio realizado | Responsable |
 |---|---|---|---|
 | V_1_0_0 | 2026-11-24 | Versión inicial: variación de cronograma, costo y calidad de la línea base de 14 semanas y del cierre final (CR-01), con corte al 30-11-2026 | Inciso Aguilar Elizabeth Antonela |
+| V_1_0_0 | 2026-11-30 | Ajuste de la fecha; las cifras no cambian | Inciso Aguilar Elizabeth Antonela |

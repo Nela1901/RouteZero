@@ -11,7 +11,7 @@
 | **Integrantes** | Inciso Aguilar Elizabeth Antonela, Espinoza Tiza Yago Imanol, Guerra Lozano Keen, Uscuvilca Ramos Abraham Luis |
 | **Fuentes** | Retrospectivas de los Sprints 1 a 4 (la última, presentada en la Inspección 05 del 20-11-2026), registros de impedimentos de cada sprint y los reportes 01 a 06 de esta carpeta |
 | **Fecha de Reunión de Cierre** | 2026-11-22 (reunión de cierre del equipo, declarada por la líder del proyecto). Esta versión consolida lo conversado ese día con las cuatro retrospectivas de sprint (la última, presentada en la Inspección 05 del 20-11-2026) |
-| **Fecha de elaboración** | 2026-11-24 |
+| **Fecha** | 2026-11-30 |
 | **Versión** | 1.0.0 |
 
 ---
@@ -50,3 +50,4 @@ Conclusiones consolidadas en la reunión de cierre del 22-11-2026 y en las retro
 | Versión | Fecha | Cambio realizado | Responsable |
 |---|---|---|---|
 | V_1_0_0 | 2026-11-24 | Versión inicial: lecciones aprendidas consolidadas de las retrospectivas de los Sprints 1 a 4 y de los reportes de cierre | Inciso Aguilar Elizabeth Antonela |
+| V_1_0_0 | 2026-11-30 | Ajuste de la fecha; el contenido no cambia | Inciso Aguilar Elizabeth Antonela |

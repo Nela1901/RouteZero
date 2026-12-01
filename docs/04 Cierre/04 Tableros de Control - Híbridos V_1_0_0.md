@@ -11,7 +11,6 @@
 | **Integrantes** | Inciso Aguilar Elizabeth Antonela, Espinoza Tiza Yago Imanol, Guerra Lozano Keen, Uscuvilca Ramos Abraham Luis |
 | **Frecuencia de Actualización** | **Predictivo** (costo, cronograma y EVM): en cada corte de sprint (02-10, 16-10, 30-10 y 13-11) y al cierre de la línea base (22-11), y el 30-11 en el cierre final. **Adaptativo** (Story Points, flujo): Jira, actualizado al cerrar cada sprint |
 | **Fecha de Corte** | 2026-11-30 |
-| **Fecha de elaboración** | 2026-11-24 |
 | **Versión** | 1.0.0 |
 
 ---
@@ -55,7 +54,7 @@ Quedaron fuera, a propósito, las métricas técnicas finas (por ejemplo cada ti
 | Calidad y validación (SonarQube, OWASP, WCAG, Playwright, SUS) | Adaptativo | 🟡 Ámbar | Quality Gate aprobado y 0 vulnerabilidades, pero 4 de 40 criterios de WCAG y brechas manuales de OWASP abiertos |
 | Rendimiento en infraestructura gratuita (Render) | Adaptativo | 🟡 Ámbar | Rutas en 29.1 s (límite 45 s) y re-optimización en 22.2 a 27.1 s (límite 30 s), pero arranque en frío de 51.7 s (IMP-027) |
 | Proceso de revisión de código (aprobación de Pull Request) | Adaptativo | 🟡 Ámbar | Aprobación de un compañero solo en el #60 y el #64; acción de retrospectiva abierta |
-| Cierre final: reportes, video y sustentación (CR-01) | Predictivo | 🟡 Ámbar | En elaboración en las semanas 15 y 16; sustentación el 04-12 |
+| Cierre final: reportes, video y sustentación (CR-01) | Predictivo | 🟡 Ámbar | Siete reportes y video entregados; falta la sustentación del 04-12 |
 
 **Lectura.** Ninguna fila está en rojo. Todo lo que se planificó está entregado (verde) y los puntos ámbar son controles de calidad abiertos y el margen del cierre final, cada uno con su plan de acción en los reportes 02 y 07.
 
@@ -110,3 +109,4 @@ Quedaron fuera, a propósito, las métricas técnicas finas (por ejemplo cada ti
 | Versión | Fecha | Cambio realizado | Responsable |
 |---|---|---|---|
 | V_1_0_0 | 2026-11-24 | Versión inicial: tablero híbrido con semáforo por componente, justificación de métricas, diagrama de flujo acumulado de Jira y gráficos de valor ganado | Inciso Aguilar Elizabeth Antonela |
+| V_1_0_0 | 2026-11-30 | Ajuste de la fecha y del estado del cierre final en el semáforo; las cifras no cambian | Inciso Aguilar Elizabeth Antonela |
