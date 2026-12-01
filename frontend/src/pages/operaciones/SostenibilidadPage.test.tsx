@@ -105,14 +105,22 @@ describe("SostenibilidadPage", () => {
   });
 
   it("cambiar el atajo del periodo vuelve a consultar con las nuevas fechas", async () => {
-    responder(conDatos, plan);
-    render(<SostenibilidadPage />);
-    await screen.findByText("Distancia recorrida");
+    // El día 1 del mes «Este mes» y «Hoy» son el mismo rango y no habría consulta nueva: se fija una fecha a mitad de mes
+    vi.useFakeTimers({ toFake: ["Date"] });
+    vi.setSystemTime(new Date(2026, 9, 23, 12, 0, 0));
+    try {
+      responder(conDatos, plan);
+      render(<SostenibilidadPage />);
+      await screen.findByText("Distancia recorrida");
 
-    await userEvent.click(screen.getByRole("button", { name: "Hoy" }));
-    await waitFor(() => expect(api.get).toHaveBeenCalledTimes(4));
-    const [, hasta] = /desde=([\d-]+)&hasta=([\d-]+)/.exec(vi.mocked(api.get).mock.calls[2][0] as string)!.slice(1);
-    expect(vi.mocked(api.get).mock.calls[2][0]).toContain(`desde=${hasta}`);
+      await userEvent.click(screen.getByRole("button", { name: "Hoy" }));
+      await waitFor(() => expect(api.get).toHaveBeenCalledTimes(4));
+      const [, hasta] = /desde=([\d-]+)&hasta=([\d-]+)/.exec(vi.mocked(api.get).mock.calls[2][0] as string)!.slice(1);
+      expect(vi.mocked(api.get).mock.calls[2][0]).toContain(`desde=${hasta}`);
+      expect(hasta).toBe("2026-10-23");
+    } finally {
+      vi.useRealTimers();
+    }
   });
 
   it("muestra los árboles necesarios, la alerta de la meta con sus acciones y las alianzas", async () => {
