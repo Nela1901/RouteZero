@@ -10,7 +10,7 @@
 | **Líder del Proyecto** | Inciso Aguilar Elizabeth Antonela |
 | **Integrantes** | Inciso Aguilar Elizabeth Antonela, Espinoza Tiza Yago Imanol, Guerra Lozano Keen, Uscuvilca Ramos Abraham Luis |
 | **Fecha de Cierre** | Sustentación final del 04-12-2026 (semana 16). La línea base de 14 semanas terminó el 22-11-2026 |
-| **Fecha de elaboración** | 2026-11-24 (corte de datos: 2026-11-30) |
+| **Fecha** | 2026-11-30 |
 | **Versión** | 1.0.0 |
 
 ---
@@ -135,3 +135,4 @@ No hubo re-baseline: el acta de constitución, el presupuesto, el plan de Jira y
 | Versión | Fecha | Cambio realizado | Responsable |
 |---|---|---|---|
 | V_1_0_0 | 2026-11-24 | Versión inicial: reporte final del proyecto con desempeño predictivo y adaptativo, hitos con fechas reales, riesgos e impedimentos y evaluación del éxito | Inciso Aguilar Elizabeth Antonela |
+| V_1_0_0 | 2026-11-30 | Ajuste de la fecha; las cifras no cambian | Inciso Aguilar Elizabeth Antonela |

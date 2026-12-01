@@ -219,6 +219,7 @@ RouteZero/
 │   │   ├── 11. Base de datos V_1_10_0.md
 │   │   ├── 12. Modelo C4 V_1_3_0.md
 │   │   ├── 13. Restricciones V_1_2_0.md
+│   │   ├── 14. Contexto, soluciones similares e impacto V_1_0_0.md
 │   │   └── historial Inicio/   (27 versiones anteriores)
 │   ├── 02 Planificación/
 │   │   ├── 01 Transformando a ágil V_1_1_0.md
@@ -344,6 +345,7 @@ Antes de abrir un Pull Request con cambios en la documentación se ejecuta `pyth
 | Base de datos | [`docs/01 Inicio/11. Base de datos V_1_10_0.md`](docs/01%20Inicio/11.%20Base%20de%20datos%20V_1_10_0.md) |
 | Modelo C4 | [`docs/01 Inicio/12. Modelo C4 V_1_3_0.md`](docs/01%20Inicio/12.%20Modelo%20C4%20V_1_3_0.md) |
 | Restricciones | [`docs/01 Inicio/13. Restricciones V_1_2_0.md`](docs/01%20Inicio/13.%20Restricciones%20V_1_2_0.md) |
+| Contexto, soluciones similares e impacto | [`docs/01 Inicio/14. Contexto, soluciones similares e impacto V_1_0_0.md`](docs/01%20Inicio/14.%20Contexto%2C%20soluciones%20similares%20e%20impacto%20V_1_0_0.md) |
 
 ---
 

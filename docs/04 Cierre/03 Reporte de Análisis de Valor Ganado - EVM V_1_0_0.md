@@ -12,8 +12,7 @@
 | **Integrantes** | Inciso Aguilar Elizabeth Antonela, Espinoza Tiza Yago Imanol, Guerra Lozano Keen, Uscuvilca Ramos Abraham Luis |
 | **Presupuesto hasta la Conclusión (BAC)** | **USD $10,304.00** (trabajo $9,200.00 + reserva de contingencia $1,104.00, el 12 %) |
 | **Estado General** | **VERDE** en la línea base (SPI 1.00 y CPI 1.15 al 22-11-2026); **ÁMBAR** en la proyección con el cierre final (CR-01), que deja un margen de solo $80 |
-| **Fecha de corte** | 2026-11-30 (cierre de la semana 15). La línea base terminó el 22-11-2026 (semana 14) |
-| **Fecha de elaboración** | 2026-11-24 |
+| **Fecha de Corte** | 2026-11-30. La línea base terminó el 22-11-2026 (semana 14); el costo acumulado incluye la semana 15 |
 | **Versión** | 1.0.0 |
 
 ---
@@ -142,7 +141,7 @@ En ambos cortes las tres proyecciones quedaron por debajo del BAC, y el costo fi
 - **Qué es.** La consigna de la evaluación final pide siete reportes de cierre, un video y la sustentación del viernes 04-12-2026. Ese trabajo no estaba en la línea base de 14 semanas, por lo que se registra como cambio de alcance **CR-01**. **La línea base no se modificó** y todo el reporte la mide contra el BAC original.
 - **Costo de las dos semanas.** AC de la semana 15 (23-11 a 29-11): $639.00. AC proyectado de la semana 16 (30-11 a 06-12): $639.00.
 - **AC acumulado al corte del 30-11-2026** (semanas 1 a 15): $9,585.00 = $8,946.00 de la línea base + $639.00 de la semana 15. Es el 93.0 % del BAC.
-- **Estado de los datos de la semana 15.** El reporte se elaboró el 24-11-2026. El costo de la semana 15 se calcula con las horas semanales declaradas y se confirma el 30-11-2026; si el equipo trabaja más o menos horas, el AC se actualiza en una nueva versión.
+- **Estado de los datos de la semana 15.** El equipo confirmó el 30-11-2026 que en la semana 15 trabajó las horas semanales declaradas (8.2 h la líder y 7 h cada uno de los otros tres), por lo que el AC acumulado de $9,585.00 se mantiene. Solo el costo de la semana 16 es una estimación.
 - **El margen es estrecho: $80.** Equivale a unas 3.2 horas adicionales de la líder (a $25) o 4 horas adicionales de cualquier otro integrante (a $20) en las dos semanas. Si se supera, el proyecto cerraría por encima del BAC, y el reporte final lo declarará con su causa raíz. El avance del CR-01 (entregables terminados sobre nueve: siete reportes, video y sustentación) se medirá con su propio EV al cierre, en el reporte final.
 
 ---
@@ -166,3 +165,4 @@ En ambos cortes las tres proyecciones quedaron por debajo del BAC, y el costo fi
 | Versión | Fecha | Cambio realizado | Responsable |
 |---|---|---|---|
 | V_1_0_0 | 2026-11-24 | Versión inicial: análisis de valor ganado de la línea base (14 semanas) con corte al 30-11-2026, tres fórmulas de EAC, EAC seleccionado con el cierre final CR-01 y limitaciones | Inciso Aguilar Elizabeth Antonela |
+| V_1_0_0 | 2026-11-30 | Se confirman las horas de la semana 15 (8.2 h la líder y 7 h cada uno de los otros tres) y se ajusta la fecha; las cifras no cambian | Inciso Aguilar Elizabeth Antonela |
